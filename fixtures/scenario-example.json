@@ -1,0 +1,9 @@
+{
+  "unit_dollars": 80,
+  "budget_units": 5,
+  "channels": [
+    {"id": "cedar", "min_units": 1, "max_units": 3, "starts": {"low": 900, "base": 1200, "high": 1500}, "decrement": 350},
+    {"id": "maple", "min_units": 0, "max_units": 4, "starts": {"low": 450, "base": 800, "high": 1600}, "decrement": 500},
+    {"id": "spruce", "min_units": 1, "max_units": 2, "starts": {"low": 350, "base": 600, "high": 700}, "decrement": 400}
+  ]
+}

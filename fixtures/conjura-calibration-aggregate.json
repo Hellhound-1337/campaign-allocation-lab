@@ -1,0 +1,421 @@
+{
+  "schema": "m08-conjura-vintage-validation-1",
+  "source_sha256": "a5d117718d224e8d3b55fbd0a92c58ce9d68c3286574f73ccb892fa426bd2378",
+  "citation": "Anderson, Anthony (2024). Multi-Region Marketing Mix Modelling (MMM) Dataset for Several eCommerce Brands. figshare. Dataset.",
+  "doi": "https://doi.org/10.6084/m9.figshare.25314841.v3",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "selection": {
+    "archive_rows": 132759,
+    "filtered_series": 30,
+    "invalid_series": 1,
+    "insufficient_or_gapped_series": 0,
+    "duplicate_org_series": 0,
+    "chosen_series": 5
+  },
+  "series": [
+    {
+      "alias": "Cohort 1",
+      "initial_dates": [
+        "2022-05-30",
+        "2023-01-08"
+      ],
+      "calibration_dates": [
+        "2023-01-09",
+        "2023-04-02"
+      ],
+      "validation_dates": [
+        "2023-04-03",
+        "2023-06-25"
+      ],
+      "results": [
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 8,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 69,
+          "validation_first_half_covered": 35,
+          "validation_second_half_covered": 34,
+          "validation_mae_exact": "139/28",
+          "validation_mean_interval_width_exact": "667/42",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 12,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 78,
+          "validation_first_half_covered": 38,
+          "validation_second_half_covered": 40,
+          "validation_mae_exact": "139/28",
+          "validation_mean_interval_width_exact": "323/14",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 7,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 60,
+          "validation_first_half_covered": 31,
+          "validation_second_half_covered": 29,
+          "validation_mae_exact": "473/84",
+          "validation_mean_interval_width_exact": "1157/84",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 12,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 76,
+          "validation_first_half_covered": 37,
+          "validation_second_half_covered": 39,
+          "validation_mae_exact": "473/84",
+          "validation_mean_interval_width_exact": "1889/84",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        }
+      ]
+    },
+    {
+      "alias": "Cohort 2",
+      "initial_dates": [
+        "2020-11-21",
+        "2021-07-02"
+      ],
+      "calibration_dates": [
+        "2021-07-03",
+        "2021-09-24"
+      ],
+      "validation_dates": [
+        "2021-09-25",
+        "2021-12-17"
+      ],
+      "results": [
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 34,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 51,
+          "validation_first_half_covered": 40,
+          "validation_second_half_covered": 11,
+          "validation_mae_exact": "5059/84",
+          "validation_mean_interval_width_exact": "68",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        },
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 45,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 58,
+          "validation_first_half_covered": 42,
+          "validation_second_half_covered": 16,
+          "validation_mae_exact": "5059/84",
+          "validation_mean_interval_width_exact": "90",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 41,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 54,
+          "validation_first_half_covered": 42,
+          "validation_second_half_covered": 12,
+          "validation_mae_exact": "1629/28",
+          "validation_mean_interval_width_exact": "82",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 56,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 62,
+          "validation_first_half_covered": 42,
+          "validation_second_half_covered": 20,
+          "validation_mae_exact": "1629/28",
+          "validation_mean_interval_width_exact": "112",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        }
+      ]
+    },
+    {
+      "alias": "Cohort 3",
+      "initial_dates": [
+        "2020-06-14",
+        "2021-01-23"
+      ],
+      "calibration_dates": [
+        "2021-01-24",
+        "2021-04-17"
+      ],
+      "validation_dates": [
+        "2021-04-18",
+        "2021-07-10"
+      ],
+      "results": [
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 38,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 66,
+          "validation_first_half_covered": 30,
+          "validation_second_half_covered": 36,
+          "validation_mae_exact": "349/12",
+          "validation_mean_interval_width_exact": "76",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 51,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 70,
+          "validation_first_half_covered": 33,
+          "validation_second_half_covered": 37,
+          "validation_mae_exact": "349/12",
+          "validation_mean_interval_width_exact": "102",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 35,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 61,
+          "validation_first_half_covered": 26,
+          "validation_second_half_covered": 35,
+          "validation_mae_exact": "507/14",
+          "validation_mean_interval_width_exact": "70",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 51,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 67,
+          "validation_first_half_covered": 32,
+          "validation_second_half_covered": 35,
+          "validation_mae_exact": "507/14",
+          "validation_mean_interval_width_exact": "102",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        }
+      ]
+    },
+    {
+      "alias": "Cohort 4",
+      "initial_dates": [
+        "2021-07-26",
+        "2022-03-06"
+      ],
+      "calibration_dates": [
+        "2022-03-07",
+        "2022-05-29"
+      ],
+      "validation_dates": [
+        "2022-05-30",
+        "2022-08-21"
+      ],
+      "results": [
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 46,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 62,
+          "validation_first_half_covered": 26,
+          "validation_second_half_covered": 36,
+          "validation_mae_exact": "185/6",
+          "validation_mean_interval_width_exact": "92",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 64,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 78,
+          "validation_first_half_covered": 37,
+          "validation_second_half_covered": 41,
+          "validation_mae_exact": "185/6",
+          "validation_mean_interval_width_exact": "128",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 37,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 62,
+          "validation_first_half_covered": 26,
+          "validation_second_half_covered": 36,
+          "validation_mae_exact": "2347/84",
+          "validation_mean_interval_width_exact": "74",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 50,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 77,
+          "validation_first_half_covered": 36,
+          "validation_second_half_covered": 41,
+          "validation_mae_exact": "2347/84",
+          "validation_mean_interval_width_exact": "100",
+          "operator_guard": "conditional",
+          "withheld_reasons": []
+        }
+      ]
+    },
+    {
+      "alias": "Cohort 5",
+      "initial_dates": [
+        "2022-12-23",
+        "2023-08-03"
+      ],
+      "calibration_dates": [
+        "2023-08-04",
+        "2023-10-26"
+      ],
+      "validation_dates": [
+        "2023-10-27",
+        "2024-01-18"
+      ],
+      "results": [
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 901,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 33,
+          "validation_first_half_covered": 16,
+          "validation_second_half_covered": 17,
+          "validation_mae_exact": "12027/7",
+          "validation_mean_interval_width_exact": "50445/28",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        },
+        {
+          "model": "three-weekday-median",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 1196,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 41,
+          "validation_first_half_covered": 20,
+          "validation_second_half_covered": 21,
+          "validation_mae_exact": "12027/7",
+          "validation_mean_interval_width_exact": "197185/84",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 80,
+          "calibration_radius_orders": 1177,
+          "absolute_residual_rank": 68,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 52,
+          "validation_first_half_covered": 23,
+          "validation_second_half_covered": 29,
+          "validation_mae_exact": "130787/84",
+          "validation_mean_interval_width_exact": "15954/7",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        },
+        {
+          "model": "previous-weekday",
+          "coverage_nominal": 90,
+          "calibration_radius_orders": 2012,
+          "absolute_residual_rank": 77,
+          "calibration_count": 84,
+          "validation_count": 84,
+          "validation_covered": 65,
+          "validation_first_half_covered": 31,
+          "validation_second_half_covered": 34,
+          "validation_mae_exact": "130787/84",
+          "validation_mean_interval_width_exact": "25394/7",
+          "operator_guard": "withheld",
+          "withheld_reasons": [
+            "Holdout undercoverage triggered the predeclared 10-point degradation guard."
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Real dated web purchase counts; forecasts are retrospective, computed from earlier observation dates only, not published then or source-vintage authenticated. No ad spend, marketing response, budget decision, or causal estimate. Serial dependence and shift limit coverage interpretation."
+}

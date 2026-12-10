@@ -1,0 +1,10 @@
+{
+  "unit_dollars": 250,
+  "budget_units": 24,
+  "channels": [
+    {"id":"search","min_units":4,"max_units":13,"starts":{"low":620,"base":1000,"high":1100},"decrement":66},
+    {"id":"email","min_units":2,"max_units":9,"starts":{"low":730,"base":850,"high":960},"decrement":48},
+    {"id":"display","min_units":3,"max_units":12,"starts":{"low":580,"base":900,"high":1240},"decrement":83},
+    {"id":"referral","min_units":0,"max_units":5,"starts":{"low":450,"base":570,"high":670},"decrement":32}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "unit_dollars": 125,
+  "budget_units": 6,
+  "channels": [
+    {"id":"search","min_units":1,"max_units":4,"starts":{"low":200,"base":410,"high":700},"decrement":100},
+    {"id":"retention","min_units":2,"max_units":4,"starts":{"low":80,"base":120,"high":130},"decrement":20},
+    {"id":"community","min_units":0,"max_units":2,"starts":{"low":350,"base":400,"high":430},"decrement":30}
+  ]
+}
