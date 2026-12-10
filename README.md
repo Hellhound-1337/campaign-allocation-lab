@@ -2,26 +2,22 @@
 
 Compare a budget allocation against alternatives under explicit constraints, uncertainty and hypothetical response curves.
 
+## Feasibility, regret and a separate calibration clock
+
+**Optimization path.** Parse the total in integer budget units alongside per-channel floors, ceilings and hypothetical response curves → reject impossible totals → evaluate feasible allocations under low, base and high response assumptions. Compare the same allocation across all assumptions before comparing it with the separately reoptimized best allocation in each state. Regret equals that state's best modeled outcome minus the fixed plan's outcome. A minimax-regret policy limits the worst such gap, while a base-optimal policy asks a narrower question. The discrete optimizer’s comparison checks an exact dynamic-programming baseline; being at a channel bound by itself does not prove it has economic value.
+
+**Independent interval check.** The historical panel forecasts from earlier matching weekdays, calibrates a radius from earlier absolute residuals, then measures the fraction covered on a later chronological holdout. At 90% nominal, the five anonymous groups covered 78, 58, 70, 78 and 41 of 84 dates. Groups two and five were withheld; these counts are not pooled as a blanket coverage promise. A held-out forecast can miss its interval without telling us anything about a spender's causal return. New deployment work would first test calibration after a time or channel shift rather than infer response curves from those coverage counts.
+
+**Reproduce.** With Python 3.12 and a browser, run `python3.12 -B m08.py serve-workbench --port 0` from the repo root. Compare fictional allocation policies, enter a total below the combined floor, then open the separate archived calibration aggregate. Stop with Ctrl+C. The historical aggregate is attributed to the [Figshare source, version 3](https://doi.org/10.6084/m9.figshare.25314841.v3). No live data, bidding or spend is required.
+
+## Visual evidence
+
+No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+
 [Professional case study](https://app.notion.com/p/43298b9d180981c19124f1440dade737)
 
-## Run the local demonstration
+## Sources and redistribution
 
-Requires Python 3.12 and a browser. It uses the Python standard library.
-From this directory run:
+Private review snapshot; no public distribution license is granted here.
 
-```sh
-python3.12 -B m08.py serve-workbench --port 0
-```
-
-Open the printed loopback address. Use the included sample; no service credentials are needed.
-Press **Ctrl+C** in the terminal when done.
-
-## What to look for
-
-Compare a budget allocation against alternatives under explicit constraints, uncertainty and hypothetical response curves.
-
-## Scope and attribution
-
-No budget is spent. Licensed archived aggregate calibration is separate from the fictional allocation and implies neither causal response nor actual returns.
-
-See the included source notes for attribution and scope. This repository is for private review. No open-source license is granted by this snapshot.
+Included references: [DATA_SOURCES.md](DATA_SOURCES.md).
