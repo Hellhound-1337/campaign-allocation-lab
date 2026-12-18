@@ -10,9 +10,7 @@ Compare a budget allocation against alternatives under explicit constraints, unc
 
 **Reproduce.** With Python 3.12 and a browser, run `python3.12 -B m08.py serve-workbench --port 0` from the repo root. Compare fictional allocation policies, enter a total below the combined floor, then open the separate archived calibration aggregate. Stop with Ctrl+C. The historical aggregate is attributed to the [Figshare source, version 3](https://doi.org/10.6084/m9.figshare.25314841.v3). No live data, bidding or spend is required.
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study](https://app.notion.com/p/43298b9d180981c19124f1440dade737)
 
