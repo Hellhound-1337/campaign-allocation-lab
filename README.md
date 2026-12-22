@@ -1,6 +1,6 @@
 # Campaign Allocation Lab
 
-Compare a budget allocation against alternatives under explicit constraints, uncertainty and hypothetical response curves.
+The useful question is not simply which channel gets the next dollar, but what happens if the assumptions change. Compare hypothetical allocations under explicit constraints, uncertainty and response curves.
 
 ## Feasibility, regret and a separate calibration clock
 
@@ -12,10 +12,10 @@ Compare a budget allocation against alternatives under explicit constraints, unc
 
 ## Case study
 
-[Professional case study](https://app.notion.com/p/43298b9d180981c19124f1440dade737)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
 
 Included references: [DATA_SOURCES.md](DATA_SOURCES.md).
